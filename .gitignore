@@ -1,3 +1,11 @@
 bin/
 obj/
-
+**/bin/
+**/obj/
+*.user
+.vs/
+.vscode/
+*.swp
+build/
+__pycache__/
+*.pyc

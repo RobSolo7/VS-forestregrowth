@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forest Regrowth: mod database description</title>
+<!--
+  HOW TO USE: upload the screenshots to the mod page first, then replace each REPLACE-... image
+  address below with the uploaded copy's address on moddbcdn.vintagestory.at (Simple VS Manager
+  only shows images from that server). Open this file in your browser, select everything (Ctrl+A),
+  copy (Ctrl+C) and paste into the Description box on mods.vintagestory.at.
+-->
+<style>
+  body { font-family: Georgia, serif; max-width: 860px; margin: 2em auto; line-height: 1.5; color: #222; }
+  img { max-width: 100%; }
+  table { border-collapse: collapse; } td, th { border: 1px solid #bbb; padding: 4px 8px; text-align: left; }
+</style>
+</head>
+<body>
+<div style="max-width: 800px;">
+
+<p><img src="REPLACE-banner-1280x400.png" alt="Forest Regrowth" style="width: 100%; height: auto;"></p>
+
+<p><strong>Forests that live, for Vintage Story 1.22.</strong> Vanilla forests never come back on their own. With Forest Regrowth, trees seed new trees around them: forest edges creep out into the land around them, clearings fill back in, and woods that burn or are struck by lightning recover over the next few years, the way real forests do. All of it follows the climate, so each place regrows the trees the world would have grown there.</p>
+
+<h2>Features</h2>
+<ul>
+  <li><strong>Forest edges creep</strong>: every tree throws seed. Most lands within a few blocks; a little is carried far by wind and animals (birch and kapok far, acorns and walnuts close).</li>
+  <li><strong>Real seedling rules</strong>: seeds need soil or forest floor with room around them. Under a canopy only shade-tolerant trees (maple, ebony, redwood) do well; in open sun, pioneers (birch, pine, larch) win.</li>
+  <li><strong>Grassland stays grassland</strong>: land the world made without trees takes seedlings far less readily, so forests creep into meadow and steppe at their edges without swallowing them.</li>
+  <li><strong>Climate-aware</strong>: uses the game's own tree worldgen rule, so regrowth puts back what worldgen would have put there.</li>
+  <li><strong>Gradual</strong>: new trees wait three in-game years before they seed themselves.</li>
+  <li><strong>Clearings fill in</strong>: forest floor far from any tree slowly gets seedlings, pioneers first.</li>
+  <li><strong>Fire recovery</strong>: burned forest is remembered and regrows: oaks, birches and redwoods sprout from their roots, fire opens pine cones, pioneers blow in.</li>
+  <li><strong>Lightning</strong>: a strike can blast the leaves off a tree, opening a gap that fills in again.</li>
+  <li><strong>Natural growth</strong>: new trees start as a planted seed and grow on the game's own sapling timer.</li>
+  <li><strong>Leaves your land alone</strong>: never plants in land claims, and only in soil and forest floor.</li>
+  <li><strong>Server-side</strong>: players don't need it; installing it on clients adds a <em>Forests</em> handbook category.</li>
+  <li><strong>Fully configurable</strong>: every rate, every tree.</li>
+</ul>
+
+<p><img src="REPLACE-spread-1280.png" alt="A forest edge creeping into meadow over five years" style="width: 100%; height: auto;"></p>
+<p><img src="REPLACE-burn-1280.png" alt="A burned pine and oak wood recovering over three years" style="width: 100%; height: auto;"></p>
+<p><em>Both pictures are simulated with the mod's own rules.</em></p>
+
+<h2>Made with AI</h2>
+<p>Forest Regrowth 2.0 was built with AI. The code, game data, handbook, documentation and images were written by Claude (Anthropic's AI model), with the ideas, design decisions and review from RobSolo7.</p>
+
+<h2>Installing</h2>
+<p>Drop the zip, unzipped, into <code>VintagestoryData/Mods</code> on the server (or in singleplayer). Players can install it too for the handbook pages. Requires Vintage Story 1.22. <strong>Updating from 1.x?</strong> Your config is upgraded automatically.</p>
+
+<h2>Config</h2>
+<p><code>VintagestoryData/ModConfig/forestregrowth.json</code>, created on first run with every setting filled in: <code>Spread</code>, <code>Clearings</code>, <code>Fire</code>, <code>Lightning</code>, <code>Ground</code>, <code>Performance</code> and a <code>Species</code> entry per tree. Every setting, with quick recipes: <a href="https://github.com/RobSolo7/VS-forestregrowth/blob/main/docs/CONFIG.md">CONFIG.md</a>. Use <code>/forest reload</code> after editing.</p>
+
+<h2>Admin commands</h2>
+<table>
+  <tr><th>Command</th><th>Does</th></tr>
+  <tr><td><code>/forest</code></td><td>Status</td></tr>
+  <tr><td><code>/forest here</code></td><td>What regrowth sees at the block you look at: ground, shade, crowding, climate, which trees suit it</td></tr>
+  <tr><td><code>/forest species</code></td><td>Every tree and its settings</td></tr>
+  <tr><td><code>/forest stats</code></td><td>Saplings planted, and why seeds failed</td></tr>
+  <tr><td><code>/forest scars</code></td><td>Burns and lightning gaps near you</td></tr>
+  <tr><td><code>/forest grow [months]</code></td><td>Run regrowth as if months passed (testing)</td></tr>
+  <tr><td><code>/forest strike</code></td><td>Call lightning on what you look at (testing)</td></tr>
+</table>
+
+<h2>Compatibility</h2>
+<ul>
+  <li><strong>Modded trees</strong> that follow vanilla block names are picked up automatically.</li>
+  <li><strong>Other tree-spreading mods</strong> add to this one; lower <code>Spread.SeedsPerTreePerMonth</code> if forests grow too fast.</li>
+  <li>Adds no blocks or items: safe to remove from a world.</li>
+</ul>
+
+<h2>Known issues</h2>
+<ul>
+  <li>Regrowth only happens near players.</li>
+  <li>Lightning only starts fires if the world's <em>Lightning fires</em> setting is on.</li>
+</ul>
+
+<h2>Reporting bugs</h2>
+<p>Open an issue on <a href="https://github.com/RobSolo7/VS-forestregrowth/issues">GitHub</a> with what happened, how to make it happen again, your game and mod version, <code>server-main.log</code> and your other mods.</p>
+
+<h2>Links</h2>
+<ul>
+  <li><a href="https://github.com/RobSolo7/VS-forestregrowth">Source code</a></li>
+  <li><a href="https://github.com/RobSolo7/VS-forestregrowth/blob/main/docs/SPECIES.md">Tree species</a></li>
+  <li><a href="https://github.com/RobSolo7/VS-forestregrowth/blob/main/CHANGELOG.md">Changelog</a></li>
+</ul>
+
+</div>
+</body>
+</html>

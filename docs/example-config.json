@@ -1,0 +1,196 @@
+{
+  "_readme": "Forest Regrowth settings. Every option is explained at https://github.com/RobSolo7/VS-forestregrowth/blob/main/docs/CONFIG.md . Restart the server after editing (or use /forest reload). Delete this file to restore all defaults; delete one entry under Species to reset just that tree.",
+  "ConfigVersion": 2,
+  "Enabled": true,
+  "Spread": {
+    "Enabled": true,
+    "SeedsPerTreePerMonth": 0.35,
+    "YearsUntilSeeding": 3.0,
+    "SeedlingSurvival": 0.6,
+    "DistanceMultiplier": 1.0,
+    "LongDistanceShare": 0.05,
+    "LongDistanceFactor": 4.0,
+    "MaxDistance": 48,
+    "OpenLandChance": 0.25
+  },
+  "Clearings": {
+    "Enabled": true,
+    "SeedsPerBlockPerMonth": 0.004,
+    "FreeRadius": 6,
+    "PioneerBoost": 3.0
+  },
+  "Fire": {
+    "Enabled": true,
+    "RegrowAfterMonths": 1.0,
+    "RecoveryYears": 3.0,
+    "SeedsPerPatchPerMonth": 6.0,
+    "ResproutChance": 0.7,
+    "SerotinousBoost": 4.0
+  },
+  "Lightning": {
+    "Enabled": true,
+    "CrownDamageChance": 0.35,
+    "CrownDamageRadius": 2.5
+  },
+  "Ground": {
+    "GroundBlocks": [
+      "game:soil-*",
+      "game:forestfloor-*"
+    ],
+    "ReplaceablePlants": [
+      "game:tallgrass-*",
+      "game:flower-*"
+    ],
+    "RespectLandClaims": true
+  },
+  "Performance": {
+    "TickIntervalSeconds": 5.0,
+    "ScanRange": 64,
+    "SamplesPerPlayer": 48,
+    "MaxCatchUpDays": 2.0,
+    "MaxPlantingsPerTick": 8
+  },
+  "Species": {
+    "default": {
+      "Code": "default",
+      "Enabled": true,
+      "SeedDistance": 6.0,
+      "SeedRate": 1.0,
+      "ShadeTolerance": 0.5,
+      "Pioneer": false,
+      "AfterFire": "Seed",
+      "Note": "Any tree without its own entry (most modded trees)"
+    },
+    "birch": {
+      "Code": "birch",
+      "Enabled": true,
+      "SeedDistance": 12.0,
+      "SeedRate": 1.4,
+      "ShadeTolerance": 0.15,
+      "Pioneer": true,
+      "AfterFire": "Resprout",
+      "Note": "Tiny wind-blown seed in huge numbers; first tree on burns and clearings; sprouts from stumps"
+    },
+    "pine": {
+      "Code": "pine",
+      "Enabled": true,
+      "SeedDistance": 10.0,
+      "SeedRate": 1.0,
+      "ShadeTolerance": 0.25,
+      "Pioneer": true,
+      "AfterFire": "Serotinous",
+      "Note": "Winged seed; many pines keep cones sealed until fire opens them, reseeding their own burns"
+    },
+    "larch": {
+      "Code": "larch",
+      "Enabled": true,
+      "SeedDistance": 10.0,
+      "SeedRate": 1.0,
+      "ShadeTolerance": 0.1,
+      "Pioneer": true,
+      "AfterFire": "Seed",
+      "Note": "The most light-hungry conifer; thick bark survives ground fires and it colonises burns from the edge"
+    },
+    "oak": {
+      "Code": "oak",
+      "Enabled": true,
+      "SeedDistance": 5.0,
+      "SeedRate": 0.8,
+      "ShadeTolerance": 0.45,
+      "Pioneer": false,
+      "AfterFire": "Resprout",
+      "Note": "Heavy acorns fall close, but jays bury them hundreds of metres away; vigorous root sprouter"
+    },
+    "walnut": {
+      "Code": "walnut",
+      "Enabled": true,
+      "SeedDistance": 4.0,
+      "SeedRate": 0.6,
+      "ShadeTolerance": 0.3,
+      "Pioneer": false,
+      "AfterFire": "Resprout",
+      "Note": "Big nuts spread by squirrels; needs light; sprouts from the stump"
+    },
+    "maple": {
+      "Code": "maple",
+      "Enabled": true,
+      "SeedDistance": 8.0,
+      "SeedRate": 1.2,
+      "ShadeTolerance": 0.9,
+      "Pioneer": false,
+      "AfterFire": "Resprout",
+      "Note": "Helicopter seeds; seedlings wait for years in deep shade for a gap"
+    },
+    "crimsonkingmaple": {
+      "Code": "crimsonkingmaple",
+      "Enabled": true,
+      "SeedDistance": 8.0,
+      "SeedRate": 1.2,
+      "ShadeTolerance": 0.9,
+      "Pioneer": false,
+      "AfterFire": "Resprout",
+      "Note": "As maple"
+    },
+    "acacia": {
+      "Code": "acacia",
+      "Enabled": true,
+      "SeedDistance": 6.0,
+      "SeedRate": 0.8,
+      "ShadeTolerance": 0.15,
+      "Pioneer": true,
+      "AfterFire": "Resprout",
+      "Note": "Pods eaten and spread by grazers; heat breaks seed dormancy; savanna fires and resprouting go together"
+    },
+    "kapok": {
+      "Code": "kapok",
+      "Enabled": true,
+      "SeedDistance": 16.0,
+      "SeedRate": 0.8,
+      "ShadeTolerance": 0.2,
+      "Pioneer": true,
+      "AfterFire": "Seed",
+      "Note": "Seed floats far on silky fibre; a fast gap and clearing colonist"
+    },
+    "baldcypress": {
+      "Code": "baldcypress",
+      "Enabled": true,
+      "SeedDistance": 4.0,
+      "SeedRate": 0.6,
+      "ShadeTolerance": 0.3,
+      "Pioneer": false,
+      "AfterFire": "Resprout",
+      "Note": "Cones float and drift on water; sprouts from stumps"
+    },
+    "redwood": {
+      "Code": "redwood",
+      "Enabled": true,
+      "SeedDistance": 6.0,
+      "SeedRate": 0.5,
+      "ShadeTolerance": 0.75,
+      "Pioneer": false,
+      "AfterFire": "Resprout",
+      "Note": "Famous for surviving fire and sprouting rings of new trunks from burned roots"
+    },
+    "ebony": {
+      "Code": "ebony",
+      "Enabled": true,
+      "SeedDistance": 5.0,
+      "SeedRate": 0.4,
+      "ShadeTolerance": 0.85,
+      "Pioneer": false,
+      "AfterFire": "Seed",
+      "Note": "Fruit spread by animals; slow, shade-loving rainforest tree"
+    },
+    "purpleheart": {
+      "Code": "purpleheart",
+      "Enabled": true,
+      "SeedDistance": 8.0,
+      "SeedRate": 0.5,
+      "ShadeTolerance": 0.6,
+      "Pioneer": false,
+      "AfterFire": "Seed",
+      "Note": "Winged seed; rainforest canopy tree"
+    }
+  },
+  "LogPlanting": false
+}

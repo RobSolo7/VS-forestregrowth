@@ -1,0 +1,16 @@
+{
+  "type": "code",
+  "modid": "forestregrowth",
+  "name": "Forest Regrowth",
+  "version": "2.0.0",
+  "description": "Forests that live. Trees seed saplings around them so forest edges creep outwards, clearings fill back in, and burned or lightning-struck woods recover the way real forests do. Server-side; install on clients too for the handbook pages.",
+  "authors": [ "RobSolo7" ],
+  "website": "https://github.com/RobSolo7/VS-forestregrowth",
+  "side": "Universal",
+  "requiredOnClient": false,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.0",
+    "survival": ""
+  }
+}
